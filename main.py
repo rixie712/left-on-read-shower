@@ -1,4 +1,4 @@
-"""Left-on-read excuse, first draft after team review.
+"""Left-on-read excuse, revised after team review.
 Concrete scene, absurd consequence: the reply was
 composed, felt, and promoted to sent without sending.
 """
