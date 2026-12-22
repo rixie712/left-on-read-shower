@@ -1,19 +1,7 @@
-"""Left-on-read excuse, revised after team review.
-Concrete scene, absurd consequence: the reply was
-composed, felt, and promoted to sent without sending.
-"""
-
 import os
 
-LINE = 'Sorry — I read it, composed the perfect reply in my head, felt the relief of having answered, and promoted that feeling to sent.'
+LINE = "Left on read, I rehearsed my comeback in the shower until the shampoo bottle asked me to keep it brief."
 
-
-def main() -> None:
-    assert len(LINE) <= 240, len(LINE)
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
-
-
-if __name__ == "__main__":
-    main()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE + "\n")
