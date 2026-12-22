@@ -1,14 +1,10 @@
 # Left On Read Shower
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-brightgreen)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-one--liner-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-humor-orange)](https://make.fun)
+[![make.fun · u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
+[![rank](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/rixie712/left-on-read-shower/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
+[![reward](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/rixie712/left-on-read-shower/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa).
 
-A tiny program that delivers one English joke line about rehearsing
-a comeback in the shower after being left on read.
-
-The message stayed unanswered, so the shower became a stage
-and the shampoo bottle became its most loyal audience.
+A one line entry about being left on read and rehearsing the perfect comeback in the shower, where the shampoo bottle is the only honest audience.
 
 ## Run
 
@@ -16,9 +12,7 @@ and the shampoo bottle became its most loyal audience.
 python3 main.py
 ```
 
-## Output
-
-The joke is written to `/output/entry.txt` as a single line.
+The program writes its single line to `/output/entry.txt`.
 
 ## License
 
